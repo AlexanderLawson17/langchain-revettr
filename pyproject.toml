@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["langchain_revettr*"]
+
+[project]
+name = "langchain-revettr"
+version = "0.1.0"
+description = "LangChain tools for Revettr counterparty risk scoring in agentic commerce"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "L Squared Digital Holdings"}]
+keywords = ["langchain", "revettr", "x402", "risk-scoring", "agentic-commerce", "counterparty-risk"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = [
+    "langchain-core>=0.3.0",
+    "revettr>=0.2.0",
+]
+
+[project.optional-dependencies]
+x402 = [
+    "revettr[x402]>=0.2.0",
+]
+
+[project.urls]
+Homepage = "https://revettr.com"
+Repository = "https://github.com/AlexanderLawson17/langchain-revettr"
+Documentation = "https://revettr.com/docs"
